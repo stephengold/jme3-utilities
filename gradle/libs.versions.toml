@@ -3,7 +3,7 @@
 [versions]
 
 checkstyle = "14.5.0"
-jme = "3.10.0-beta2"
+jme = "3.10.0-stable"
 nifty = "1.4.3"
 
 [libraries]
